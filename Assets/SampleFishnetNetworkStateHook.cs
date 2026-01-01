@@ -49,10 +49,6 @@ public class SampleFishnetNetworkStateHook : MonoBehaviour
                 if (!gameServerHandle.IsValid())
                     gameServerHandle = serverManager.SpawnAddressableAsync(gameServerAssetRef);
                 break;
-            case LocalConnectionState.StoppedError:
-                break;
-            case LocalConnectionState.StoppedClosed:
-                break;
             default:
                 break;
         }
