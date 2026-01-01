@@ -23,6 +23,7 @@ MonoBehaviour:
     assetReference:
       m_AssetGUID: 
       m_SubObjectName: 
+      m_SubObjectGUID: 
       m_SubObjectType: 
       m_EditorAssetChanged: 0
     status: 0
@@ -33,6 +34,7 @@ MonoBehaviour:
     assetReference:
       m_AssetGUID: b707bfb04f8459c42ad8baec4f3aa809
       m_SubObjectName: 
+      m_SubObjectGUID: 
       m_SubObjectType: 
       m_EditorAssetChanged: 0
     status: 0
@@ -43,6 +45,7 @@ MonoBehaviour:
     assetReference:
       m_AssetGUID: 626c537ebf171504682ec4ac535eee6e
       m_SubObjectName: 
+      m_SubObjectGUID: 
       m_SubObjectType: 
       m_EditorAssetChanged: 0
     status: 0
